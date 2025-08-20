@@ -1,0 +1,23 @@
+Discussion of Results:
+
+1. Pros and cons of bootstrapping in Easy21:
+   - Pros: Bootstrapping can lead to faster learning as it updates estimates based on other estimates
+   - Cons: It can introduce bias and may not converge to the true value function in some cases
+
+2. Would you expect bootstrapping to help more in blackjack or Easy21? Why?
+   - Bootstrapping would likely help more in blackjack because it has a larger state space
+   - Easy21 has a relatively small state space, so Monte Carlo methods can work well
+
+3. Pros and cons of function approximation in Easy21:
+   - Pros: It can generalize across states and handle continuous state spaces
+   - Cons: It may not capture the exact optimal policy and can be more computationally expensive
+
+4. How would you modify the function approximator to get better results?
+   - Use more features with finer granularity
+   - Try different types of features (e.g., tile coding, radial basis functions)
+   - Experiment with different step sizes and exploration strategies
+
+5. Observations from all lambda curves:
+   - Lower λ values (more bootstrapping) typically learn faster but may converge to biased solutions
+   - Higher λ values (less bootstrapping) learn slower but may achieve lower final error
+   - The optimal λ depends on the specific problem and the trade-off between speed and accuracy
